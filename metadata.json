@@ -1,0 +1,6 @@
+{
+  "name": "Biến động giá xăng dầu 5 kỳ điều hành",
+  "description": "Đồ thị đường, biểu đồ cột và đồ họa phân tích biến động giá xăng, dầu trong nước qua 5 kỳ điều hành từ ngày 5-11 đến 3-12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
